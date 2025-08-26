@@ -112,7 +112,6 @@ Both apps provide:
 
 - **Test Accuracy**: >99%
 - **Model Size**: ~6.3MB
-- **Inference Speed**: <100ms per prediction
 
 ## 🔗 Links
 
